@@ -1,0 +1,17 @@
+# Pliki wynikowe QEMU
+fw_jump.elf
+Image
+rootfs.ext2
+compilation_log.txt
+
+# Symulacja
+*.out
+*.vcd
+
+# Moduł jądra
+*.ko
+*.o
+*.mod.*
+
+# Backupy edytorów
+*~
